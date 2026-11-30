@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'project-desk:' + self.registration.scope;
-const BUILD_ID = '1635c70-labs';
+const BUILD_ID = '4005a19-labs';
 const CACHE_NAME = CACHE_PREFIX + ':' + BUILD_ID;
 const AI_RUNTIME_CACHE = CACHE_PREFIX + ':ai-runtime-v1';
 
@@ -11,8 +11,8 @@ const CORE_ASSETS = [
   './pwa-192x192.png',
   './pwa-512x512.png'
   , "./assets/project-desk-icon-Dh_qYnAx.png"
-, "./assets/index-CSxpDKTh.css"
-, "./assets/index-R15NkJ_6.js"
+, "./assets/index-Dq-Bdtk2.css"
+, "./assets/index-DgQXPtaJ.js"
 ];
 
 self.addEventListener('install', (event) => {
@@ -50,6 +50,8 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
   const appPath = new URL(self.registration.scope).pathname;
   const relativePath = url.pathname.slice(appPath.length);
+  // Receiver configuration is never precached or served stale. It is requested only after opt-in.
+  if (relativePath === 'usage-config.json') return;
   // Do not intercept a nested app (e.g. Labs under a Stable preview scope).
   if (!url.pathname.startsWith(appPath) || (relativePath.includes('/') && !relativePath.startsWith('assets/'))) return;
   if (req.mode === 'navigate' && relativePath && relativePath !== 'index.html') return;
