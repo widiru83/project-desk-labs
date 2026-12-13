@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'project-desk:' + self.registration.scope;
-const BUILD_ID = '229de64-labs';
+const BUILD_ID = '4a58d60-labs';
 const CACHE_NAME = CACHE_PREFIX + ':' + BUILD_ID;
 const AI_RUNTIME_CACHE = CACHE_PREFIX + ':ai-runtime-v1';
 
@@ -11,13 +11,39 @@ const CORE_ASSETS = [
   './pwa-192x192.png',
   './pwa-512x512.png'
   , "./assets/project-desk-icon-Dh_qYnAx.png"
-, "./assets/index-BNIXxO3o.css"
-, "./assets/index-BHk0frjv.js"
-, "./assets/ImportModal-D1jqBeao.js"
+, "./assets/index-BcWW3kaV.css"
+, "./assets/react-vendor-Dw1SOEuV.js"
+, "./assets/lucide-vendor-B74GFqNv.js"
+, "./assets/index-D82lCoRg.js"
+, "./assets/DashboardView-CcRtohS3.js"
+, "./assets/TaskTableView-XW2gdobb.js"
+, "./assets/GanttView-Js5bvKoJ.js"
+, "./assets/CalendarView-BIiDtLgp.js"
+, "./assets/SCurveChart-B0Fh3Tia.js"
+, "./assets/KanbanView-BG0--yQy.js"
+, "./assets/LogbookView-BWMP7VBZ.js"
+, "./assets/TimeTrackingAndKpiView-DWGJ_3QW.js"
+, "./assets/CostManagementView-Dkz4Picb.js"
+, "./assets/RiskView-QV3gqCDF.js"
+, "./assets/BusinessObjectivesView-BS7AOnJl.js"
+, "./assets/AssetManagementView-DM0XuE22.js"
+, "./assets/ProjectDocumentsView-D613dpFj.js"
+, "./assets/DataPortabilityView-CbW49zDz.js"
+, "./assets/SettingsView-BbIpAAsa.js"
+, "./assets/UserManagementView-CngC5ZHJ.js"
+, "./assets/PortfolioDashboardView-qh4u3cgb.js"
+, "./assets/CollapsibleSection-CbnyBpXy.js"
+, "./assets/ChangeRequestsView-BSrcO4Qr.js"
+, "./assets/TablePagination-DQGMu0TY.js"
+, "./assets/CopilotView-BPLdweFw.js"
+, "./assets/StakeholdersView-DRAKhxx2.js"
+, "./assets/WebReportCenter-BCCdOSir.js"
+, "./assets/csvService-DyAme8b3.js"
+, "./assets/ImportModal-Cfw5az0y.js"
 , "./assets/projectRecordWorker-Cju1koN4.js"
-, "./assets/planningWorker-Blyd_Eg8.js"
-, "./assets/reportWorker-CtND9dEB.js"
-, "./assets/importWorker-CtEkusHH.js"
+, "./assets/planningWorker-DeDZdNxK.js"
+, "./assets/importWorker-Cgm8iA3Y.js"
+, "./assets/reportWorker-1BqW3a9g.js"
 ];
 
 self.addEventListener('install', (event) => {
